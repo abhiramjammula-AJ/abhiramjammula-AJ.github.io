@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Abhiram Jammula portfolio</title>
+<meta name="description" content="Abhiram Jammula: MSc Data Science student. Projects in LLM evaluation, NLP and forecasting.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--g:#00463c;--lime:#e6f5c8;--coral:#ff6f59;--bg:light-dark(#ffffff,#0b1714);--ink:light-dark(#10201c,#e8f1ee);--mut:light-dark(#4a5d58,#9db3ad);--rule:light-dark(#d9e3e0,#22342f);--panel:light-dark(#f1f7f2,#12221e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;line-height:1.05;margin:0}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+nav{background:var(--g);color:#fff;padding:12px max(5vw,16px);display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+nav b{font-family:"Inter Tight";font-size:18px;margin-right:auto}
+nav a{text-decoration:none;color:var(--lime);padding:10px 2px}
+nav a:hover,nav a:focus-visible{color:#fff;text-decoration:underline}
+.hero{background:var(--g);color:#fff;padding-top:clamp(16px,3vw,40px)}
+.hero h1{font-size:clamp(36px,6vw,52px);font-weight:700}
+.hero .sub{color:var(--lime);font-size:clamp(17px,2vw,21px);margin:12px 0 0;max-width:60ch}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:6px;text-decoration:none;font-weight:600}
+.btn.p{background:var(--lime);color:var(--g)}.btn.s{border:1.5px solid var(--lime);color:var(--lime)}
+.btn:focus-visible,nav a:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.map{width:100%;height:auto;display:block;margin-top:clamp(20px,3vw,36px)}
+.avail{background:var(--lime);color:var(--g);padding:14px max(5vw,16px);font-weight:500}
+.avail .in{display:flex;gap:10px 28px;flex-wrap:wrap}
+h2{font-size:clamp(30px,4vw,40px);margin-bottom:8px}
+.lead{color:var(--mut);max-width:65ch;margin:0 0 24px}
+.feat{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start;border-top:3px solid var(--g);padding-top:22px}
+@media(max-width:800px){.feat{grid-template-columns:minmax(0,1fr)}}
+.feat h3{font-size:clamp(24px,3vw,30px)}
+.tags{color:var(--mut);font-size:14px;margin:6px 0 12px}
+.feat ul,.card ul,.job ul{padding-left:20px;margin:8px 0}
+.feat li,.card li,.job li{margin-bottom:6px}
+.gap{background:var(--panel);border-radius:8px;padding:20px}
+.gap h4{margin:0 0 4px;font:600 15px/1.3 Inter}
+.gap p.n{margin:0 0 14px;color:var(--mut);font-size:14px}
+.row{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:10px;align-items:center;margin:8px 0;font-size:14px}
+.bars{display:grid;gap:4px}
+.bar{height:16px;border-radius:3px;position:relative}
+.bar span{position:absolute;right:6px;top:-1px;font-size:12px;font-weight:600}
+.bar.v{background:var(--mut);opacity:.55}.bar.h{background:var(--coral)}
+.bar.h span{color:#3a0d05}.bar.v span{color:#fff}
+.key{display:flex;gap:16px;font-size:13px;color:var(--mut);margin-top:10px;flex-wrap:wrap}
+.key i{display:inline-block;width:12px;height:12px;border-radius:2px;vertical-align:-1px;margin-right:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:18px;margin-top:28px}
+.card{border-top:3px solid var(--g);padding-top:14px}
+:root .card,:root .feat{border-color:light-dark(var(--g),#3fa38c)}
+.card h3{font-size:21px}
+.big{font-family:"Inter Tight";font-size:34px;font-weight:700;color:light-dark(var(--g),#7fd6bf);margin:8px 0 0;line-height:1}
+.big small{font:500 13px Inter;color:var(--mut);display:block;margin-top:4px}
+.more{display:inline-block;margin-top:6px;font-weight:600;color:light-dark(var(--g),#7fd6bf);min-height:44px;line-height:44px}
+.wip{display:inline-block;font-size:12px;font-weight:600;background:var(--coral);color:#3a0d05;border-radius:4px;padding:1px 7px;margin-left:6px;vertical-align:3px}
+.alt{background:var(--panel)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px)}
+@media(max-width:800px){.two{grid-template-columns:minmax(0,1fr)}}
+.job{border-left:3px solid var(--g);padding:2px 0 2px 16px;margin-bottom:22px}
+.job h3{font-size:19px}.job .when{color:var(--mut);font-size:14px}
+.skills{display:grid;gap:14px}
+.skills div b{display:block;font-size:14px;color:var(--mut);font-weight:600}
+footer{background:var(--g);color:#fff}
+footer h2{color:#fff}
+footer .links{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+footer .addr{color:var(--lime);margin-top:14px;font-size:15px}
+@media(prefers-reduced-motion:no-preference){.train{animation:run 9s ease-in-out infinite alternate}}
+@keyframes run{from{transform:translateX(0)}to{transform:translateX(var(--d,0px))}}
+</style></head>
+<body>
+<nav aria-label="Sections"><b>Abhiram Jammula</b><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+
+<header class="hero band" style="padding-bottom:0">
+ <div class="in">
+  <h1>I check whether models are actually right.</h1>
+  <p class="sub">MSc Data Science student at Aston University. I build NLP and ML systems, compare every model with a simple baseline, and report the result honestly, including when the model loses.</p>
+  <div class="acts"><a class="btn p" href="#work">See projects</a><a class="btn s" href="https://github.com/abhiramjammula-AJ">GitHub</a><a class="btn s" href="https://linkedin.com/in/abhiram-jammula-38937224b">LinkedIn</a></div>
+  <svg class="map" id="map" viewBox="0 0 1200 230" role="img" aria-label="Timeline drawn as a rail line: BTech at SRM University AP from 2021, Cloud Engineer intern at APSSDC in 2023, Data Scientist intern at AI Variant in 2025, MSc at Aston University from 2026, and ML roles from June 2027.">
+   <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00463c"/><stop offset="1" stop-color="#0a5a4d"/></linearGradient></defs>
+   <rect width="1200" height="230" fill="url(#sky)"/>
+   <path d="M0 200 C150 170 260 186 380 172 S640 150 760 168 S1040 182 1200 160 V230 H0Z" fill="#0d6a5a" opacity=".55"/>
+   <path d="M0 214 C220 196 420 210 640 198 S980 206 1200 192 V230 H0Z" fill="#127a67" opacity=".6"/>
+   <g fill="none" stroke-linecap="round">
+    <path d="M40 120 H300 L340 80 H640 L680 120 H1160" stroke="#e6f5c8" stroke-width="10"/>
+    <path d="M40 120 H300 L340 80 H640 L680 120 H1160" stroke="#00463c" stroke-width="2" stroke-dasharray="1 14" opacity=".5"/>
+   </g>
+   <g id="st"></g>
+   <g class="train" id="train">
+    <ellipse cx="96" cy="137" rx="46" ry="4" fill="#002b25" opacity=".45"/>
+    <rect x="52" y="101" width="88" height="30" rx="9" fill="#ff6f59"/>
+    <rect x="52" y="101" width="88" height="10" rx="5" fill="#ff8f7d"/>
+    <rect x="62" y="110" width="14" height="10" rx="2" fill="#e6f5c8"/><rect x="82" y="110" width="14" height="10" rx="2" fill="#e6f5c8"/><rect x="102" y="110" width="14" height="10" rx="2" fill="#e6f5c8"/>
+    <path d="M140 105 q10 3 10 14 v8 h-10z" fill="#d9503c"/>
+    <circle cx="70" cy="132" r="4" fill="#10201c"/><circle cx="124" cy="132" r="4" fill="#10201c"/>
+   </g>
+  </svg>
+ </div>
+</header>
+<div class="avail"><div class="in"><span>Available for an Applied ML or Data Science internship from June 2027</span><span>London, UK</span><span>Student visa now, then Graduate visa (no sponsorship needed)</span></div></div>
+
+<section class="band" id="work"><div class="in">
+ <h2>Projects</h2>
+ <p class="lead">Each one reports a baseline and its limits, so you can see what the model actually adds.</p>
+ <article class="feat">
+  <div>
+   <h3>Small-LLM agent evaluation harness</h3>
+   <p class="tags">Python, Ollama, Hugging Face, pytest, GitHub Actions · Dec 2026</p>
+   <p>Three open small language models (0.5B to 1.7B, 4-bit, on a laptop) translate 27 JavaScript functions to Python, once directly and once in an agent loop that runs tests and retries. The agent only sees visible tests; scoring uses hidden ones.</p>
+   <ul>
+    <li>Visible tests rated 67-81% of answers correct. Hidden tests found 26-33%.</li>
+    <li>The agent loop raised visible passes by up to 11 points but real correctness by at most 7: it mostly optimises for the checks it can see.</li>
+    <li>A prompt listing the exact JavaScript traps did not help, and the regression check caught 3 previously passing results per model that it broke.</li>
+    <li>Instruction-following scored separately from correctness: models kept the requested function name in only 48-78% of answers.</li>
+   </ul>
+   <a class="more" href="https://github.com/abhiramjammula-AJ/slm-agent-eval">Code and full results on GitHub</a>
+  </div>
+  <div class="gap" aria-label="Chart: share of answers that look correct on visible tests versus are correct on hidden tests, agent mode">
+   <h4>Looks right vs is right</h4>
+   <p class="n">Share of 27 tasks passed, agent mode</p>
+   <div id="gapbars"></div>
+   <div class="key"><span><i style="background:var(--mut);opacity:.55"></i>Visible tests</span><span><i style="background:var(--coral)"></i>Hidden tests</span></div>
+  </div>
+ </article>
+ <div class="grid" id="cards"></div>
+</div></section>
+
+<section class="band alt" id="experience"><div class="in two">
+ <div>
+  <h2>Experience</h2>
+  <div id="jobs" style="margin-top:20px"></div>
+ </div>
+ <div>
+  <h2>Education</h2>
+  <div style="margin-top:20px">
+   <div class="job"><h3>MSc Data Science, Aston University</h3><div class="when">Jun 2026 to May 2027</div>
+    <ul><li>Applied Machine Learning, AI: Vision and Reality, Bayesian Theory (PyMC)</li><li>Dissertation: DFAI, a Python middleware library for AI reliability (in progress)</li></ul></div>
+   <div class="job"><h3>BTech Computer Science (Cybersecurity), SRM University AP</h3><div class="when">2021 to 2025 · CGPA 7.78/10</div></div>
+  </div>
+  <h2 style="margin-top:28px">Leadership</h2>
+  <div class="job" style="margin-top:20px"><h3>Team lead, UK fintech client project</h3><div class="when">Aston client project · Sep to Nov 2026</div>
+   <ul><li>Led a team of six and pitched a verified-milestone payment pilot to the founder.</li><li>Designed a synthetic test dataset with 19 planted fraud cases and 6 honest controls, with detection and false-flag measures.</li></ul></div>
+ </div>
+</div></section>
+
+<section class="band" id="skills"><div class="in two">
+ <div>
+  <h2>Skills</h2>
+  <div class="skills" style="margin-top:20px">
+   <div><b>LLMs and NLP</b>Hugging Face Transformers, Ollama, small open models, agent tool-calling loops, LLM evaluation and regression tracking, quantised on-device inference, TF-IDF, sentiment analysis</div>
+   <div><b>Machine learning</b>PyTorch, scikit-learn, LightGBM, XGBoost, time series (ARIMA), Bayesian modelling (PyMC)</div>
+   <div><b>Engineering</b>Python, SQL, DuckDB, FastAPI, Docker, GitHub Actions CI, pytest, Git, Linux, AWS (Lambda, Auto Scaling)</div>
+  </div>
+ </div>
+ <div>
+  <h2>Languages</h2>
+  <div class="skills" style="margin-top:20px">
+   <div><b>English</b>Fluent</div><div><b>Telugu</b>Native</div><div><b>Also</b>Hindi, and German (beginner, learning)</div>
+  </div>
+ </div>
+</div></section>
+
+<footer class="band" id="contact"><div class="in">
+ <h2>Get in touch</h2>
+ <p style="max-width:60ch;margin:10px 0 0">Happy to talk about internships, evaluation work, or any of the projects above.</p>
+ <div class="links"><a class="btn p" href="mailto:abhiram.jammula.j@gmail.com">Email me</a><a class="btn s" href="https://github.com/abhiramjammula-AJ">GitHub</a><a class="btn s" href="https://linkedin.com/in/abhiram-jammula-38937224b">LinkedIn</a></div>
+ <p class="addr">abhiram.jammula.j@gmail.com</p>
+</div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const stops=[[40,"SRM AP","2021"],[210,"APSSDC","2023"],[490,"AI Variant","2025"],[860,"Aston MSc","2026"],[1160,"ML roles","Jun 2027"]];
+$('st').innerHTML=stops.map(([x,n,y],i)=>{const yy=x>340&&x<640?80:120,last=i===stops.length-1;return `<circle cx="${x}" cy="${yy}" r="${last?13:11}" fill="${last?'#ff6f59':'#00463c'}" stroke="#e6f5c8" stroke-width="5"/>
+<text x="${x}" y="${yy-26}" text-anchor="${i===0?'start':last?'end':'middle'}" fill="#fff" font-family="Inter Tight,Inter,sans-serif" font-weight="700" font-size="22">${n}</text>
+<text x="${x}" y="${yy+42}" text-anchor="${i===0?'start':last?'end':'middle'}" fill="#e6f5c8" font-family="Inter,sans-serif" font-size="17">${y}</text>`}).join('');
+$('train').style.setProperty('--d','60px');
+
+const gap=[["Qwen 0.5B",67,30],["Qwen 1.5B",81,33],["SmolLM2 1.7B",81,33]];
+$('gapbars').innerHTML=gap.map(([m,v,h])=>`<div class="row"><span>${m}</span><div class="bars"><div class="bar v" style="width:${v}%"><span>${v}%</span></div><div class="bar h" style="width:${Math.max(h,14)}%"><span>${h}%</span></div></div></div>`).join('');
+
+const cards=[
+ {t:"DB train delay predictor",wip:1,tags:"DuckDB SQL, LightGBM, FastAPI, Docker · Dec 2026 to Mar 2027",big:"6+ min",bs:"Deutsche Bahn's own lateness threshold",pts:["Predicts whether a train will be 6+ minutes late at its next stop, from open DB timetable data.","SQL feature pipeline with a test that proves no feature uses information from after the prediction time.","LightGBM compared with simple baselines on a time-based split, served by a FastAPI endpoint in Docker with CI."]},
+ {t:"Amazon review sentiment",tags:"scikit-learn, Streamlit · AI Variant internship",big:"0.92",bs:"macro-F1, 5-fold CV, vs 59% majority baseline",pts:["TF-IDF and linear SVM on 1,440 smartphone reviews labelled by star rating.","Showed that 3-star reviews can't be separated reliably (neutral F1 about 0.3) and documented why."],url:"https://github.com/abhiramjammula-AJ/amazon-review-sentiment"},
+ {t:"Stock return forecasting",tags:"statsmodels, XGBoost, LSTM · AI Variant internship",big:"0 of 5",bs:"models meaningfully beat predicting no change",pts:["Compared linear regression, random forest, XGBoost, ARIMA and an LSTM on next-day Apple returns.","Found and fixed a leakage bug (same-day prices as inputs) before reporting."],url:"https://github.com/abhiramjammula-AJ/stock-return-forecasting"},
+ {t:"Iris template compression",tags:"NumPy, SciPy, scikit-learn · BTech capstone, team of four",big:"5.5 to 0.69 MB",bs:"lossless, round-trip verified",pts:["Huffman compression of 540 binary iris codes (10,240 bits each).","Genuine-vs-impostor evaluation module with ROC curves and equal error rate."],url:"https://github.com/abhiramjammula-AJ/iris-biometric-compression"}
+];
+$('cards').innerHTML=cards.map(c=>`<article class="card"><h3>${c.t}${c.wip?'<span class="wip">In progress</span>':''}</h3><p class="tags">${c.tags}</p><p class="big">${c.big}<small>${c.bs}</small></p><ul>${c.pts.map(p=>`<li>${p}</li>`).join('')}</ul>${c.url?`<a class="more" href="${c.url}">Code on GitHub</a>`:''}</article>`).join('');
+
+const jobs=[
+ {t:"Data Scientist Intern, AI Variant",w:"Hyderabad, India · Jun to Dec 2025",pts:["Built the sentiment classifier, after replacing noisy labels with star-rating labels and testing DistilBERT pseudo-labels.","Benchmarked five forecasting models for daily stock returns and reported the honest result: none beat the naive baseline.","Wrote up results in plain language for non-technical colleagues."]},
+ {t:"Cloud Engineer Intern, APSSDC",w:"Andhra Pradesh, India · Jun to Aug 2023",pts:["Deployed scalable AWS infrastructure and tuned instances and auto-scaling on the Cloud Ninja project.","Wrote an AWS Lambda automation that detects and corrects non-compliant resource configurations."]}
+];
+$('jobs').innerHTML=jobs.map(j=>`<div class="job"><h3>${j.t}</h3><div class="when">${j.w}</div><ul>${j.pts.map(p=>`<li>${p}</li>`).join('')}</ul></div>`).join('');
+}
+</script>
+</body></html>
